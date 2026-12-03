@@ -5,7 +5,7 @@
     <box label="car" xtl="408.85" ytl="144.90" xbr="479.73" ybr="171.97" occluded="0" z_order="0" />
     <box label="car" xtl="274.55" ytl="150.09" xbr="321.13" ybr="169.21" occluded="0" z_order="0" />
     <box label="car" xtl="81.65" ytl="148.31" xbr="113.66" ybr="170.37" occluded="0" z_order="0" />
-    <box label="truck" xtl="38.91" ytl="145.60" xbr="82.82" ybr="173.04" occluded="0" z_order="0" />
+    <box label="car" xtl="38.91" ytl="145.60" xbr="82.82" ybr="173.04" occluded="0" z_order="0" />
     <box label="pedestrian" xtl="5.46" ytl="153.25" xbr="15.12" ybr="175.52" occluded="0" z_order="0" />
   </image>
   <image id="1" name="d19_035.jpg" width="480" height="300">
